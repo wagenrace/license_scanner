@@ -1,7 +1,9 @@
+from pathlib import Path
 from typing import List
 import requests
 from license_scanner.parse_license import parse_license
 from license_scanner.parse_license.licenses_synonyms import LICENSES_SYNONYMS
+import re
 
 license_url = "https://raw.githubusercontent.com/spdx/license-list-data/refs/heads/main/json/licenses.json"
 
@@ -44,10 +46,31 @@ if len(licenses) == 0:
     print("All licenses found in license_scanner")
 else:
     print(f"{len(licenses)} licenses not found in license_scanner")
+
     # Print for readme
     print("\nREADME\n")
+
+    all_licenses = list(set(LICENSES_SYNONYMS.values()))
     for _license in licenses:
         print(f"- {_license[0]}")
+        all_licenses.append(_license[0])
+
+    # Sort but based on lower case
+    all_licenses = sorted(all_licenses, key=lambda x: x.lower())
+
+    readme_path = Path(__file__).parents[1] / "README.md"
+    readme_full_text = readme_path.read_text()
+    new_readme_licenses = (
+        "\n## Supported licenses\n\n- " + "\n- ".join(all_licenses) + "\n\n#"
+    )
+    new_readme_text = re.sub(
+        r"\n## Supported licenses\n\n((.*\n)*)\n#",
+        new_readme_licenses,
+        readme_full_text,
+    )
+
+    readme_path.write_text(new_readme_text)
+
     # Print new variables
     print("\nVariables\n")
 
