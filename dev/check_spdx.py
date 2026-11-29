@@ -72,11 +72,43 @@ else:
     readme_path.write_text(new_readme_text)
 
     # Print new variables
-    print("\nVariables\n")
+    python_path = (
+        Path(__file__).parents[1]
+        / "src"
+        / "license_scanner"
+        / "parse_license"
+        / "licenses_synonyms.py"
+    )
 
+    # New variable names
+    start_string = "# start: all licenses variables"
+    stop_string = "# stop: all licenses variables"
+    python_full_text = python_path.read_text()
+    all_license_variables = re.findall(
+        rf"{start_string}\n((.*\n)*){stop_string}",
+        python_full_text,
+    )[0][0].split("\n")
+
+    print("\nVariables\n")
     for _license in licenses:
         variable_name = create_variable_name(_license[1])
-        print(f'{variable_name} = "{_license[0]}"')
+        new_line = f'{variable_name} = "{_license[0]}"'
+        print(new_line)
+        all_license_variables.append(new_line)
+
+    all_license_variables = sorted(all_license_variables)
+    all_license_variables = [i for i in all_license_variables if i]
+
+    new_raw_string = (
+        start_string + "\n" + "\n".join(all_license_variables) + "\n" + stop_string
+    )
+
+    python_full_text = re.sub(
+        rf"{start_string}\n((.*\n)*){stop_string}",
+        new_raw_string,
+        python_full_text,
+    )
+
     print("\nSynonyms\n")
     # Print first lines of LICENSES_SYNONYMS
     for _license in licenses:
@@ -87,4 +119,6 @@ else:
     for _license in licenses:
         variable_name = create_variable_name(_license[1])
         print(f'"{_license[1].lower()}" : {variable_name},')
+
+    python_path.write_text(python_full_text)
     exit(1)
