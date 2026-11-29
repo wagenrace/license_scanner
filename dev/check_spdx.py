@@ -96,6 +96,8 @@ else:
         print(new_line)
         all_license_variables.append(new_line)
 
+    # remove doubles, sort, remove empty
+    all_license_variables = list(set(all_license_variables))
     all_license_variables = sorted(all_license_variables)
     all_license_variables = [i for i in all_license_variables if i]
 
