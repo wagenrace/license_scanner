@@ -1,4 +1,5 @@
 # fmt: off
+# start: all licenses variables
 abstyles_license = "Abstyles License"
 academic_free = "Academic Free License (AFL)"
 academic_free_v1_1 = "Academic Free License v1.1"
@@ -756,9 +757,8 @@ zope_public_license_2_0 = "Zope Public License 2.0"
 zope_public_license_2_1 = "Zope Public License 2.1"
 zope_public_license_v1 = "Zope Public License v1"
 zope_public_license_v2 = "Zope Public License v2"
-
+# stop: all licenses variables
 # fmt: off
-
 unknown_license = "There is no known license"
 
 LICENSES_SYNONYMS = {
