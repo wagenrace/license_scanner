@@ -113,14 +113,35 @@ else:
 
     print("\nSynonyms\n")
     # Print first lines of LICENSES_SYNONYMS
+    start_string = "LICENSES_SYNONYMS = {"
+    stop_string = "}"
+    license_synonyms = re.findall(
+        rf"{start_string}\n((.*\n)*){stop_string}",
+        python_full_text,
+    )[0][0].split("\n")
+
     for _license in licenses:
         variable_name = create_variable_name(_license[1])
-        print(f"{variable_name}.lower() : {variable_name},")
-    print("\nIDs\n")
-    # add ids
-    for _license in licenses:
-        variable_name = create_variable_name(_license[1])
-        print(f'"{_license[1].lower()}" : {variable_name},')
+        new_licenses = f"    {variable_name}.lower() : {variable_name},"
+        print(new_licenses)
+        license_synonyms.append(new_licenses)
+        new_licenses = f'    "{_license[1].lower()}" : {variable_name},'
+        print(new_licenses)
+        license_synonyms.append(new_licenses)
+
+    # remove doubles, sort, remove empty
+    license_synonyms = list(set(license_synonyms))
+    license_synonyms = sorted(license_synonyms)
+    license_synonyms = [i for i in license_synonyms if i]
+
+    new_raw_string = (
+        start_string + "\n" + "\n".join(license_synonyms) + "\n" + stop_string
+    )
+    python_full_text = re.sub(
+        rf"{start_string}\n((.*\n)*){stop_string}",
+        new_raw_string,
+        python_full_text,
+    )
 
     python_path.write_text(python_full_text)
     exit(1)
