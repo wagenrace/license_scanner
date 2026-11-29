@@ -197,18 +197,17 @@ However, the `WITH` operator is NOT supported at the moment.
 - BSD - ask to endorse
 - BSD 0-clause license
 - BSD 1-Clause License
-- BSD 2-Clause "Simplified" License
 - BSD 2-Clause - first lines requirement
 - BSD 2-Clause - Ian Darwin variant
 - BSD 2-Clause - position unchanged variant
+- BSD 2-Clause "Simplified" License
 - BSD 2-Clause FreeBSD License
 - BSD 2-clause license
 - BSD 2-Clause NetBSD License
 - BSD 2-Clause pkgconf disclaimer variant
 - BSD 2-Clause with views sentence
-- BSD 3-Clause "New" or "Revised" License
 - BSD 3-Clause - OpenWebUI variant
-- BSD 3-Clause - position unchanged variant
+- BSD 3-Clause "New" or "Revised" License
 - BSD 3-Clause acpica variant
 - BSD 3-Clause Clear License
 - BSD 3-Clause Flex variant
@@ -392,9 +391,9 @@ However, the `WITH` operator is NOT supported at the moment.
 - Erlang Public License v1.1
 - Etalab Open License 2.0
 - EU DataGrid Software License
-- European Space Agency Public License (ESA-PL) - V2.4 - Strong Copyleft (Type 1)
 - European Space Agency Public License – v2.4 – Permissive (Type 3)
 - European Space Agency Public License – v2.4 – Weak Copyleft (Type 2)
+- European Space Agency Public License (ESA-PL) - V2.4 - Strong Copyleft (Type 1)
 - European Union Public License 1.0
 - European Union Public License 1.1
 - European Union Public License 1.2
@@ -492,7 +491,6 @@ However, the `WITH` operator is NOT supported at the moment.
 - Hippocratic License 2.1
 - Hippocratic License 3.0
 - Historical Permission Notice and Disclaimer    - INRIA-IMAG variant
-- Historical Permission Notice and Disclaimer (HPND)
 - Historical Permission Notice and Disclaimer - DEC variant
 - Historical Permission Notice and Disclaimer - documentation sell variant
 - Historical Permission Notice and Disclaimer - documentation variant
@@ -511,6 +509,7 @@ However, the `WITH` operator is NOT supported at the moment.
 - Historical Permission Notice and Disclaimer - University of California variant
 - Historical Permission Notice and Disclaimer - University of California, US export warning
 - Historical Permission Notice and Disclaimer - X11 variant
+- Historical Permission Notice and Disclaimer (HPND)
 - Historical Permission Notice and Disclaimer with MIT disclaimer
 - HPND - sell variant with safety critical systems clause
 - HPND sell variant with MIT disclaimer
@@ -539,7 +538,7 @@ However, the `WITH` operator is NOT supported at the moment.
 - Intel Open Source License
 - Interbase Public License v1.0
 - IPA Font License
-- ISC license
+- ISC License
 - ISC Veillard variant
 - ISO permission notice
 - Jam License
@@ -721,12 +720,12 @@ However, the `WITH` operator is NOT supported at the moment.
 - PostgreSQL License
 - psfrag License
 - psutils License
-- Public Data License 1.0
 - Public domain
 - Python ldap License
 - Python License 2.0
 - Python License 2.0.1
 - Python software foundation license
+- Python Software Foundation License 2.0
 - Python software foundation license v1
 - Python software foundation license v2
 - Q Public License 1.0
