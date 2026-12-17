@@ -1,5 +1,9 @@
 # History
 
+## 0.4.9 (2026-12-17)
+
+- Add description, and update Development status in PyProject.toml
+
 ## 0.4.8 (2026-11-29)
 
 - Adding 2 new licenses from SPDX
