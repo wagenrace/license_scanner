@@ -1,7 +1,8 @@
 [project]
 name = "license_scanner"
-version = "0.4.8"
+version = "0.4.9"
 dependencies = ["tomli>=1.1.0; python_version < '3.11'"]
+description = "A license scanner for Python environments"
 readme = "README.md"
 keywords = ["license", "scanner", "checker"]
 license = "MIT"
@@ -11,6 +12,9 @@ classifiers = [
   "Environment :: Console",
   "Intended Audience :: Developers",
   "Intended Audience :: System Administrators",
+  "Intended Audience :: Legal Industry",
+  "Natural Language :: English",
+  "Programming Language :: Python",
   "Operating System :: OS Independent",
   "Programming Language :: Python",
   "Programming Language :: Python :: 3",
@@ -23,7 +27,7 @@ classifiers = [
   "Programming Language :: Python :: 3.13",
   "Programming Language :: Python :: 3.14",
   "Programming Language :: Python :: 3.15",
-  "Development Status :: 4 - Beta",
+  "Development Status :: 5 - Production/Stable",
   "License :: OSI Approved :: MIT License",
 ]
 
