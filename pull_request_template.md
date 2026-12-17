@@ -8,7 +8,7 @@ Before submitting/accepting this Pull Request, please make sure:
 - [ ] Function is tested
 - [ ] All needed package are in [pyproject.toml](pyproject.toml)
 - [ ] Version number is updated
-- [ ] `HISTORY.rst` is updated
+- [ ] `HISTORY.md` is updated
 - [ ] New feature is added to `README.md`
 - [ ] New license is added to `README.md` subsection `Supported licenses`
 
@@ -19,6 +19,6 @@ Before submitting/accepting this Pull Request, please make sure:
 - [ ] Function is tested
 - [ ] All needed package are in [pyproject.toml](pyproject.toml)
 - [ ] Version number is updated
-- [ ] `HISTORY.rst` is updated
+- [ ] `HISTORY.md` is updated
 - [ ] New feature is added to `README.md`
 - [ ] New license is added to `README.md` subsection `Supported licenses`
